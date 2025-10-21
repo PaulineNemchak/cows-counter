@@ -1,0 +1,52 @@
+@font-face {
+    font-family: "Rocher";
+    src: url("./RocherColor.ttf") format("truetype"),
+    url("./RocherColor.woff2") format("woff");
+}
+
+@font-palette-values --blue {
+  font-family: "Rocher";
+  base-palette: 7;
+}
+
+@font-palette-values --purple {
+  font-family: "Rocher";
+  base-palette: 6;
+}
+
+html {
+    font-family: system-ui;
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    margin: 0;
+    font-size: 16px;
+}
+
+main {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, oklab(0.81 -0.08 -0.04), oklab(0.91 0.07 -0.05));
+}
+
+.heading {
+    font-family: 'Rocher';
+    font-palette: --blue;
+    margin: 0;
+    color: oklab(0.96 -0.01 -0.02);
+    text-shadow: 0px 0px 5px oklab(0.61 0.11 -0.08);
+    font-size: 3rem;
+}
+
+.counter {
+    margin: 0;
+    font-family: 'Rocher';
+    font-size: 6rem;
+    font-palette: --purple;
+}
