@@ -50,3 +50,7 @@ main {
     font-size: 6rem;
     font-palette: --purple;
 }
+
+.cow {
+    filter: drop-shadow(12px 0px 4px oklch(0.4897 0.1128 285.23));
+}
